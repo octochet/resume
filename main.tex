@@ -1,0 +1,252 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\input{glyphtounicode}
+\usepackage{fontawesome5}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\setlength{\footskip}{4.08003pt}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+
+\begin{center}
+    {\Huge \textbf{Chetan Moturi}} \\ \vspace{1pt}
+      \small +91 8595297795 $|$ 
+        \href{mailto:chetanmoturi21@gmail.com}{chetanmoturi21@gmail.com} $|$ 
+        \href{https://linkedin.com/in/chetanmoturi}{\faLinkedin} $|$
+        \href{https://github.com/octochet}{\faGithub} \\ \vspace{6pt}
+\end{center}
+
+
+%-----------EDUCATION-----------
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Indian Institute of Technology Tirupati}{Tirupati, AP}
+      {Bachelor of Technology in Computer Science \& Engineering}{December 2021 -- July 2025}
+      \resumeItemListStart
+        \resumeItem{CGPA: 8.75/10}
+        \resumeItem{Minor degree in Artificial Intelligence}
+        \resumeItem{Relevant Coursework: Data Structures, Algorithms, Databases, Machine Learning, Computer Networks, Operating Systems, Artificial Intelligence, Reinforcement Learning, Compilers, Computer Architecture, Parallel Computing}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Quantitative Developer [HFT]}{December 2025 -- Present}
+      {Findoc}{Gurugram, Haryana}
+      \resumeItemListStart
+        \resumeItem{Collaborated with quantitative researchers to prototype and evaluate trading signals using Python-based backtesting frameworks.}
+        \resumeItem{Developed \& optimized high frequency trading strategies in C++.}
+        \resumeItem{Tech Used: C++, gdb, Python, Pandas, Numpy, Plotly, bash, CMake.}
+      \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+    \resumeSubheading
+      {Core Engineering Intern}{February 2025 -- July 2025}
+      {Tower Research Capital}{Gurugram, Haryana}
+      \resumeItemListStart
+        \resumeItem{Built a high-performance UDP-based sFlow collector in C++, sustaining multi-Gbps traffic under synthetic benchmarking.}
+        \resumeItem{Designed a lock-minimized ingestion pipeline using epoll, SO\_REUSEPORT, and per-thread ring buffers to eliminate cross-thread contention.}
+        \resumeItem{Implemented zero-copy packet handling within user space by parsing datagrams directly from preallocated memory pools, avoiding heap allocations in the hot path.}
+        \resumeItem{Tuned kernel socket buffers and applied bounded downstream queues to reduce packet loss by ~40\% under peak load compared to the legacy system.}
+        \resumeItem{Integrated Apache Kafka as a downstream streaming layer for decoupled ingestion into monitoring and analytics systems.}
+        \resumeItem{Contributed to the firm’s Referential Data Streamer, implementing validation and merge strategies for securities reference data using Python and PostgreSQL.}
+        \resumeItem{Automated ETL workflows using Apache Airflow to improve reliability of data ingestion pipelines.}
+        \resumeItem{Tech used: C++, Network programming, Socket programming, System Design, Logging systems, Python, Postgresql, Apache Airflow, Bash.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Engineering Intern}{May 2024 -- July 2024}
+      {AIensured}{Bengaluru, Karnataka}
+      \resumeItemListStart
+        \resumeItem{Rebuilt the company’s web interface using React.js and TypeScript, improving responsiveness and reducing page load times.}
+        \resumeItem{Integrated Django REST APIs to deliver dashboards for sentiment analysis and content monitoring.}
+        \resumeItem{Developed a Python-based scraping pipelines using requests, BeautifulSoup, and scheduling mechanisms to collect articles from thousands of public news sources daily.}
+        \resumeItem{Implemented retry logic and rate limiting in data ingestion pipelines, enhancing data validation processes, which resulted in a 40\% reduction in data inconsistencies for downstream machine learning workflows.}
+        \resumeItem{Tech Used: React.js, Typescript, CSS, UI design, Python, Django, REST APIs, Web Scraping, ML workflows.}
+      \resumeItemListEnd
+    
+    \resumeSubheading
+      {Summer Research Intern}{May 2023 -- July 2023}
+      {Indraprastha Institute of Information Technology (IIIT) Delhi}{New Delhi, Delhi}
+      \resumeItemListStart
+        \resumeItem{Implemented a SAT solver in C++ based on DPLL and CDCL algorithms with clause learning and heuristic branching strategies.}
+        \resumeItem{Evaluated heuristic improvements and explored parallelization strategies using multi-threading concepts.}
+        \resumeItem{Built visualization tools to demonstrate solver decisions and backtracking for academic teaching use.}
+      \resumeItemListEnd
+    
+    % \resumeSubheading
+    %   {Apprentice}{December 2022 -- December 2022}
+    %   {Iljin Electronics}{Noida, Uttar Pradesh}
+    %   \resumeItemListStart
+    %     \resumeItem{Explored methods to generate video game dungeons based off of \emph{The Legend of Zelda}}
+    %   \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+
+\section{Key Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Bachelor Thesis: Correcting Steady-State Bias in Off-Policy Reinforcement Learning} $|$ \\\emph{Python, Pytorch, RL, OpenAI gym}}{August 2024 -- May 2025}
+          \resumeItemListStart
+            \resumeItem{Proposed a bias-correction algorithm for off-policy value prediction by adjusting steady-state distribution discrepancies between target and behavior policies.}
+            \resumeItem{Integrated density-ratio based correction with TD(0)/GTD2 under linear function approximation using a Natural Exponential Family (NEF) surrogate distribution.}
+            \resumeItem{Developed a multi-timescale stochastic approximation framework with Polyak–Ruppert averaging for stability and convergence guarantees.}
+            \resumeItem{Evaluated the method on discrete and continuous OpenAI Gym environments (MountainCar, CartPole, Acrobot), demonstrating reduced RMSE compared to baseline off-policy methods.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Reinforcement Learning Chess Engine} $|$ \emph{Python, Pytorch, RL}}{Sepetember 2024 -- November 2024}
+          \resumeItemListStart
+            \resumeItem{Implemented a chess engine using Monte Carlo Tree Search (MCTS) combined with a neural network policy-value model trained via self-play in PyTorch.}
+            \resumeItem{Designed a custom board encoding pipeline and optimized training using batched GPU inference, enabling efficient generation of self-play games.}
+            \resumeItem{Achieved consistent improvement over training iterations and surpassed a minimax baseline with handcrafted evaluation at fixed search depth.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Task Scheduling \& Job Queue System} $|$ \emph{Go, Postgres, Redis, Prometheus}}{August 2023 -- October 2023}
+          \resumeItemListStart
+            \resumeItem{Designed a job queue system with retry policies, delayed execution, and exponential backoff using Redis as the message broker.}
+            \resumeItem{Implemented worker concurrency control and rate limiting to handle burst workloads safely.}
+            \resumeItem{Added observability (metrics + logging) and idempotent job processing to ensure reliability under failure conditions.}
+            \resumeItem{Tech: Backend- Go, DB- Postgres, Broker- Redis, Metrics- Prometheus}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+%-----------PROGRAMMING SKILLS-----------
+
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: C++, Python, Go, TypeScript, SQL (PostgreSQL)} \\
+     \textbf{Frameworks \& Backend}{: Node.js (Express), Django, FastAPI, REST APIs} \\
+     \textbf{Systems \& Distributed}{: Linux, POSIX sockets, Multithreading, epoll, Redis, Apache Kafka} \\
+     \textbf{Databases}{: PostgreSQL, Redis} \\
+     \textbf{Developer Tools}{: Git, Docker, Docker Compose, Apache Airflow, Nginx} \\
+     \textbf{Libraries}{: PyTorch, scikit-learn, pandas, NumPy, Matplotlib, pybind11, pytest}
+    }}
+ \end{itemize}
+
+
+
+%-------------------------------------------
+\end{document}
